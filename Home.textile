@@ -1,0 +1,4 @@
+!https://github.com/tinkerpop/frames/raw/master/doc/images/frames-logo.png!
+
+Frames exposes a Java "Blueprints":http://blueprints.tinkerpop.com graph as a collection of interrelated domain objects.
+
