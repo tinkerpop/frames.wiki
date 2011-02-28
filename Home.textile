@@ -2,3 +2,25 @@
 
 Frames exposes a Java "Blueprints":http://blueprints.tinkerpop.com graph as a collection of interrelated domain objects.
 
+```java
+public interface Person {
+  @Property("name")
+  public String getName();
+
+  @Property("name")
+  public void setName(String name);
+  
+  @HalfRelation(label = "knows", direction = Direction.STANDARD, kind = Knows.class)
+  public Collection<Knows> getKnows();
+
+  @FullRelation(label = "knows", direction = Direction.STANDARD, kind = Person.class)
+  public Collection<Person> getKnowsPerson();
+}
+
+public class MainClass {
+  public MainClass() {
+    FrameManager manager = new FrameManager(new Neo4jGraph('/tmp/neo4j'))
+    Person person = manager.frame(graph.getVertex(1), Person.class);
+  }
+}
+```
