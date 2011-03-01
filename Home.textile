@@ -21,6 +21,7 @@ public class MainClass {
   public MainClass() {
     FrameManager manager = new FrameManager(new Neo4jGraph("/tmp/neo4j"))
     Person person = manager.frame(graph.getVertex(1), Person.class);
+    person.getName() // equals "marko"
   }
 }
 ```
