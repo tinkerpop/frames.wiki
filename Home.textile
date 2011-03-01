@@ -33,7 +33,7 @@ public class MainClass {
 }
 ```
 
-* Introduction
+* [[Introduction]]
 * Annotations (*Cheat Sheet*)
 * Conclusion
 ** [[Release Notes]]
