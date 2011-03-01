@@ -8,12 +8,12 @@ public interface Person {
   public String getName();
 
   @Property("name")
-  public void setName(String name);
-  
-  @HalfRelation(label = "knows", direction = Direction.STANDARD, kind = Knows.class)
+  public void setName(final String name);
+
+  @Relation(type=Relation.Type.HALF, label="knows", direction=Relation.Direction.STANDARD)
   public Collection<Knows> getKnows();
 
-  @FullRelation(label = "knows", direction = Direction.STANDARD, kind = Person.class)
+  @Relation(type=Relation.Type.FULL, label="knows", direction=Relation.Direction.STANDARD)
   public Collection<Person> getKnowsPerson();
 }
 
