@@ -1,3 +1,4 @@
+[[http://i579.photobucket.com/albums/ss235/krissy_bby93/icon_UnderConstruction.png|width=120px]]
 
 h2. Creating a Domain Model with Java Interfaces
 
@@ -51,3 +52,32 @@ for(Person person : marko.getKnowsPeople()) {
   System.out.println(person.getName()); // prints vadas and josh
 }
 ```
+
+h2. Adding a Few More Constructs
+
+In the example graph, there are people and there are projects. Lets model a project as a Java interface.
+
+```java
+public interface Project {
+  @Property("name")
+  public void setName(String name);
+  @Property("name")
+  public String getName();
+  @Property("lang")
+  public void setLanguage(String language);
+  @Property("lang")
+  public int getLanguage();
+
+  @Relation(label="created", direction=Direction.INVERSE)
+  public Collection<Person> getCreatedByPerson();
+}
+```
+
+There are two things that are worth exemplifying. First, while the property of the project vertex may have the key @lang@, the method to get and set the property value can be anything. The @@Property@ annotation makes it clear what the explicit property key is. Second, notice that there is no explicit @created_by@ edge in the example graph. We can infer this relation by using inverting a @created@ edge. In other words, the people who create a project are the people that the project was created by.
+
+```java
+Project ripple = manager.frame(graph.getVertex(5), Project.class);
+System.out.println(ripple.getCreatedByPerson().iterator().next().getName()) // prints josh
+```
+
+There is more to Frames, but what has been presented is the basic constructs to help get you started.
