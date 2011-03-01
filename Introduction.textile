@@ -1,0 +1,12 @@
+A "graph database":http://en.wikipedia.org/wiki/Graph_database represents a collection of vertices (nodes, dots) connected to each other by edges (arcs, lines). Some graph database vendors provide type/schema-system functionality. That is, vertices and edges are typed and there are notions of a data schema--e.g. subclassing, data validation, rules of inference, etc. Other graph database are bare-bones in that they are used only to create graph data structures. When modeling worldly objects (people, places things) and their relationships to each other, schema-based graph databases are handy. When modeling data structures such as an index, a schema becomes relatively less important. In general, as the complexity of the abstract class system increases, the need for a schema system increases.
+
+One of the drawbacks of graph databases with type/schema-systems is that the database is tied to a particular logic and data semantics (e.g. the concept of subclass is "hardcoded" into the database). When the graph database is bare-bones, the developer is free to create any type/schema-system they please. While yielding flexibility, the drawback is that, well, managing a schema is left to the developer.
+
+This is where Frames comes in. Graph databases that are "Blueprints":http://blueprints.tinkerpop.com enabled are of the bare-bones genera. With Blueprints, there are simply vertices, edges, and key/value properties. Frames is a framework to represent aspects of the underlying graph in terms of domain object and their relationships to one another. Frames attempts to be as general purpose as possible in that different data semantics can be expressed:
+
+* "object oriented":http://en.wikipedia.org/wiki/Object-oriented_programming#Formal_semantics: Objects, strongly-typed object properties, relations to other objects, classes and subclasses.
+* "description":http://en.wikipedia.org/wiki/Description_logic: Classes, objects, expressive relation restrictions, multiple inheritance through class unions, type reasoning through complicated rules of inference.
+* "syllogistic":http://en.wikipedia.org/wiki/Syllogism: Deductive reasoning through object matching.
+* etc.
+
+Frames makes use of an @Annotation@ model where by different data schemas can be developed and a graph database can be viewed as a system of logic.
