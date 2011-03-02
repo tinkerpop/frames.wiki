@@ -33,7 +33,7 @@ public class MainClass {
 
 * [[Introduction]]
 ** [[Getting Started]]
-** [[Annotations]] (*Cheat Sheet*)
 ** [[Creating Frames]]
+** [[Annotations]] (*Cheat Sheet*)
 * Conclusion
 ** [[Release Notes]]
