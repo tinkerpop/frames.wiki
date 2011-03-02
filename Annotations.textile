@@ -1,3 +1,5 @@
+[[http://duke.kenai.com/models/Duke3DprogressionSmall.jpg|height=125px]]
+
 In Frames, a schema is defined by a collection of Java interfaces. The rules that bind the Java interfaces to the underlying graph representation are defined by the following:
 
 * Method name prefixes: get, set, add, etc.
