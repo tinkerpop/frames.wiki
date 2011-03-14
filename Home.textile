@@ -22,11 +22,12 @@ public interface Person {
   public void addKnowsPerson(final Person person);
 }
 
-public class MainClass {
-  public MainClass() {
-    FrameManager manager = new FrameManager(new Neo4jGraph("/tmp/neo4j"));
-    Person person = manager.frame(graph.getVertex(1), Person.class);
-    person.getName(); // equals "marko"
+public class Frames {
+  public Frames() {
+   Graph graph =  new Neo4jGraph("/tmp/neo4j");
+   FramesManager manager = new FramesManager(graph);
+   Person person = manager.frame(graph.getVertex(1), Person.class);
+   person.getName(); // equals "marko"
   }
 }
 ```
