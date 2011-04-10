@@ -39,6 +39,7 @@ public class Frames {
 
 * [[Introduction]]
 ** [[Getting Started]]
+**** [[Frames Ecosystem]]
 ** [[Creating Frames]]
 ** [[Annotations]] (*Cheat Sheet*)
 * Conclusion
