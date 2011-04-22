@@ -10,7 +10,7 @@ Person marko = manager.frame(graph.getVertex(1), Person.class);
 Person peter = manager.frameVertex(6, Person.class);
 Iterable<Project> javaProjects = manager.frameVertices(Index.VERTICES, "lang", "java", Project.class);
 
-Knows markoKnowsVadas = manager.frame(graph.getEdge(7), Knows.class);
-Knows markoKnowsJosh = manager.frameEdge(8, Knows.class);
+Knows markoKnowsVadas = manager.frame(graph.getEdge(7), Direction.STANDARD, Knows.class);
+Knows markoKnowsJosh = manager.frameEdge(8, Direction.STANDARD, Knows.class);
 Iterable<CreatedBy> createdByRelations = manager.frameEdges(Index.EDGES, AutomaticIndex.LABEL, "created", Direction.INVERSE, CreatedBy.class);
 ```
