@@ -42,6 +42,8 @@ public class Frames {
 
 Frames can be used with "Rexster":http://rexster.tinkerpop.com through the "Rexster Kibbles":http://rexster-kibbles.tinkerpop.com Frames extension.
 
+==<hr/>==
+
 * [[Introduction]]
 ** [[Getting Started]]
 **** [[Frames Ecosystem]]
