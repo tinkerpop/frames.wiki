@@ -21,7 +21,7 @@ For non-Maven users, *download the requisite jar*:
 ```java
 public interface Person {
   @Property("name")
-  public Integer getName();
+  public String getName();
   @Adjacency(label="knows")
   public Collection<Knows> getKnows();
   @Relation(label="knows")
