@@ -10,6 +10,22 @@ All releases can be accessed through the "TinkerPop":http://tinkerpop.com Maven2
 
 ==<hr/>==
 
+!https://github.com/tinkerpop/frames/raw/master/doc/images/frames-lumber.png!
+
+h3. Version 0.3 (Lumber -- NOT OFFICIALLY RELEASED YET)
+
+```xml
+<dependency>
+  <groupId>com.tinkerpop</groupId>
+  <artifactId>frames</artifactId>
+  <version>0.3-SNAPSHOT</version>
+</dependency>
+```
+
+* Added JavaDoc
+
+==<hr/>==
+
 !https://github.com/tinkerpop/frames/raw/master/doc/images/frames-huff-and-puff.png!
 
 h3. Version 0.2 (Huff and Puff -- May 8, 2011)
