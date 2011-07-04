@@ -11,7 +11,8 @@ Below specifies that annotations that can be used when defining a Frames interfa
 | @@Property@ | @get@ | @value@ |get the property value of an element | @@Property("name")@ |
 | @@Property@ | @set@ | @value@ | set the property value of an element | @@Property("name")@ |
 | @@Property@ | @remove@ | @value@ | remove the property of an element | @@Property("name")@ |
-| @@Relation@ | @get@ | @label@, @direction@ | get the vertex @X@ related to the vertex | @@Relation(label="X", direction=Direction.STANDARD)@ |
+| @@Relation@ | @get@ | @label@, @direction@ | get the vertex or vertices @X@ related to the vertex | @@Relation(label="X", direction=Direction.STANDARD)@ |
+| @@Relation@ | @set@ | @label@, @direction@ | set the vertex or vertices @X@ related to the vertex | @@Relation(label="X", direction=Direction.STANDARD)@ |
 | @@Relation@ | @add@ | @label@, @direction@ | add a vertex @X@ related to the vertex | @@Relation(label="X", direction=Direction.STANDARD)@ |
 | @@Relation@ | @remove@ | @label@, @direction@ | remove a vertex @X@ related to the vertex | @@Relation(label="X", direction=Direction.STANDARD)@ |
 | @@Adjacency@ | @get@ | @label@, @direction@ | get the edges @X@ related to the vertex | @@Adjacency(label="X", direction=Direction.STANDARD)@ |
