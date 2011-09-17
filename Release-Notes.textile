@@ -22,6 +22,8 @@ h3. Version 0.5 (Beams -- September 18, 2011)
 </dependency>
 ```
 
+Frames 0.5 "JavaDoc":http://tinkerpop.com/maven2/com/tinkerpop/frames/0.5/api/
+
 ==<hr/>==
 
 !https://github.com/tinkerpop/frames/raw/master/doc/images/frames-studs.png!
