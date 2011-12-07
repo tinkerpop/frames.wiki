@@ -10,6 +10,22 @@ All releases can be accessed through the "TinkerPop":http://tinkerpop.com Maven2
 
 ==<hr/>==
 
+!https://github.com/tinkerpop/frames/raw/master/doc/images/frames-truss.png!
+
+h3. Version 0.6 (Truss -- December 7, 2011)
+
+```xml
+<dependency>
+  <groupId>com.tinkerpop</groupId>
+  <artifactId>frames</artifactId>
+  <version>0.6</version>
+</dependency>
+```
+
+Frames 0.6 "JavaDoc":http://tinkerpop.com/maven2/com/tinkerpop/frames/0.6/api/
+
+==<hr/>==
+
 !https://github.com/tinkerpop/frames/raw/master/doc/images/frames-beams.png!
 
 h3. Version 0.5 (Beams -- September 18, 2011)
