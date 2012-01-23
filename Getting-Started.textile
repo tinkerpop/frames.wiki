@@ -70,10 +70,13 @@ public interface Project extends VertexFrame {
 
   @Relation(label="created", direction=Direction.INVERSE)
   public Collection<Person> getCreatedByPerson();
+
+  @Adjacency(label = "created", direction = Direction.INVERSE)
+  public Collection<CreatedBy> getCreatedBy();
 }
 ```
 
-There are a few things that are worth exemplifying. First, while the property of the project vertex may have the key @lang@, the method to get and set the property value can be anything. The @@Property@ annotation makes it clear what the explicit property key is. Second, notice that there is no explicit @created_by@ edge in the example graph. We can infer this relation by using inverting a @created@ edge. In other words, the people who create a project are the people that the project was created by.
+There are a few things that are worth exemplifying. First, while the property of the project vertex may have the key @lang@, the method to get and set the property value can be anything. The @@Property@ annotation makes it clear what the explicit property key is. Second, notice that there is no explicit @created_by@ edge in the example graph. We can infer this relation by using inverting a @created@ edge. In other words, the people who create a project are the people that the project was created by. Third, note that there is a difference between a *Relation* and an *Adjacency*. A relation exists between two vertices. An adjacency exists between a vertex and edge. An adjacency is a @EdgeFrame@ and thus, a wrapper to an edge.
 
 Finally, notice that @Project@ extends the special, @VertexFrame@ interface.  While it is not necessary to extend @VertexFrame@ in order to create and manipulate Frames objects, doing so provides access to the @asVertex@ method which takes you from a frame to the underlying Blueprints vertex.  The @EdgeFrame@ interface provides a similar method, @asEdge@.
 
@@ -84,4 +87,5 @@ System.out.println(ripple.getCreatedByPerson().iterator().next().getName());  //
 System.out.println(ripple.asVertex().getId());  // prints "5"
 ```
 
+The full code for this simple domain is provided in the Frames test case available "here":https://github.com/tinkerpop/frames/tree/master/src/test/java/com/tinkerpop/frames/domain.
 There is more to Frames, but what has been presented are the basic constructs to help get you started.
