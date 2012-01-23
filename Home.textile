@@ -50,8 +50,11 @@ Frames can be used with "Rexster":http://rexster.tinkerpop.com through the "Rexs
 
 * [[Introduction]]
 ** [[Getting Started]]
-**** [[Frames Ecosystem]]
+*** [[Frames Ecosystem]]
+* Intermediate Concepts
 ** [[Creating Frames]]
 ** [[Annotations]] (*Cheat Sheet*)
+* Advanced Concepts
+** [[Registing Annotations]] 
 * Conclusion
 ** [[Release Notes]]
