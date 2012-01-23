@@ -40,3 +40,8 @@ public interface Person {
 ```
 
 The above interface uses both styles of getter and setter: a collection-valued style which allows you to set multiple values simultaneously, and gives you back all values at once, and a "functional" style which requires you to specify exactly one value (which can be null), and gives you back at most one value.  Each style has its advantages, depending on your application.
+
+h2. Using Gremlin in a Frame
+
+|_. annotation |_. method prefix |_. arguments |_. description |_. example |
+| @@GremlinGroovy@ | @get@ | @value@ | get the objects at then end of the expression | @@GremlinGroovy("out('knows')")@ |
