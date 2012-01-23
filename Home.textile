@@ -55,6 +55,6 @@ Frames can be used with "Rexster":http://rexster.tinkerpop.com through the "Rexs
 ** [[Creating Frames]]
 ** [[Annotations]] (*Cheat Sheet*)
 * Advanced Concepts
-** [[Registering Annotations]] 
+** [[User Defined Annotations]] 
 * Conclusion
 ** [[Release Notes]]
