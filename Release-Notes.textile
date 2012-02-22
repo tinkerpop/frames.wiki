@@ -1,3 +1,22 @@
+!https://github.com/tinkerpop/frames/raw/master/doc/images/frames-bracket.png!
+
+h3. Version 0.7 (Bracket -- NOT OFFICIALLY RELEASED YET)
+
+```xml
+<dependency>
+  <groupId>com.tinkerpop</groupId>
+  <artifactId>frames</artifactId>
+  <version>0.7-SNAPSHOT</version>
+</dependency>
+```
+
+* Added support for registering annotations
+* Added more @frame@-based methods to @FramesManager@
+* Added support for inference determined by a @GremlinGroovy@ annotation
+* Added helper method @FramesManager.createFramedVertex()@
+
+==<hr/>==
+
 !https://github.com/tinkerpop/frames/raw/master/doc/images/frames-truss.png!
 
 h3. Version 0.6 (Truss -- December 7, 2011)
