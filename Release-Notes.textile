@@ -1,12 +1,12 @@
 !https://github.com/tinkerpop/frames/raw/master/doc/images/frames-bracket.png!
 
-h3. Version 0.7 (Bracket -- NOT OFFICIALLY RELEASED YET)
+h3. Version 0.7 (Bracket -- February 28, 2012)
 
 ```xml
 <dependency>
   <groupId>com.tinkerpop</groupId>
   <artifactId>frames</artifactId>
-  <version>0.7-SNAPSHOT</version>
+  <version>0.7</version>
 </dependency>
 ```
 
