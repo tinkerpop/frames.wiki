@@ -15,6 +15,8 @@ Older JavaDocs: "0.6":http://tinkerpop.com/maven2/com/tinkerpop/frames/0.6/api/ 
 </dependency>
 ```
 
+Non-Maven users can get the raw jars from Apache's "Central Repository":http://search.maven.org/#browse%7C1398694123.
+
 ```java
 public interface Person {
   @Property("name")
