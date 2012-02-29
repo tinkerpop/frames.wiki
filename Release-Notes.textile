@@ -10,6 +10,8 @@ h3. Version 0.7 (Bracket -- February 28, 2012)
 </dependency>
 ```
 
+Frames 0.7 "JavaDoc":http://tinkerpop.com/maven2/com/tinkerpop/frames/0.7/api/
+
 * Added support for registering annotations
 * Added more @frame@-based methods to @FramesManager@
 * Added support for inference determined by a @GremlinGroovy@ annotation
