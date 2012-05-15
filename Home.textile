@@ -21,11 +21,11 @@ Non-Maven users can get the raw jars from Apache's "Central Repository":http://s
 public interface Person {
   @Property("name")
   public String getName();
-  @Adjacency(label="knows")
+  @Incident(label="knows")
   public Collection<Knows> getKnows();
-  @Relation(label="knows")
+  @Adjacency(label="knows")
   public Collection<Person> getKnowsPeople();
-  @Relation(label="knows")
+  @Adjacency(label="knows")
   public void addKnowsPerson(final Person person);
 }
 
