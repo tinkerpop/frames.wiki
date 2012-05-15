@@ -10,15 +10,15 @@ The @AnnotationHandler@ interface is provided below.
 ```java
 public interface AnnotationHandler<T extends Annotation> {
     public Class<T> getAnnotationType();
-    public Object processVertex(final T annotation, final Method method, final Object[] arguments, final FramesManager manager, final Vertex element);
-    public Object processEdge(final T annotation, final Method method, final Object[] arguments, final FramesManager manager, final Edge element, final Direction direction);
+    public Object processVertex(T annotation, Method method, Object[] arguments, FramesManager manager, Vertex vertex);
+    public Object processEdge(T annotation, Method method, Object[] arguments, FramesManager manager, Edge edge, Direction direction);
 }
 ```
 
 Any implementation of an @AnnotationHandler@ must implement the respective methods where @getAnnotationType()@ returns the class of the respective @Annotation@ it represents. The two methods @processVertex()@ and @processEdge()@ have arguments that provide information to allow the developer to determine the requisite logic to execute. For example, here are some aspects to reason on:
 
 * Determine if the method is a _get_, _set_, or _remove_ by @method.getName().startsWith("get")@
-* Make use of @ClassUtils@ for standard, static reasoning methods.
+* Make use of @ClassUtilities@ for standard, static reasoning methods.
 * Analyze the types of method's provided arguments.
 * Analyze the type of the methods return object.
 
