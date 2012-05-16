@@ -15,14 +15,14 @@ public interface Person {
   @Property("age")
   public int getAge();
   
-  @Relation(label="knows")
+  @Adjacency(label="knows")
   public Collection<Person> getKnowsPeople();
-  @Relation(label="knows")
+  @Adjacency(label="knows")
   public void addKnowsPerson(Person person);
   
-  @Relation(label="created")
+  @Adjacency(label="created")
   public Collection<Project> getCreatedProjects();
-  @Relation(label="created")
+  @Adjacency(label="created")
   public void addCreatedProject(Project project);
 }
 ```
@@ -68,10 +68,10 @@ public interface Project extends VertexFrame {
   @Property("lang")
   public int getLanguage();
 
-  @Relation(label="created", direction=Direction.INVERSE)
+  @Adjacency(label="created", direction=Direction.INVERSE)
   public Collection<Person> getCreatedByPerson();
 
-  @Adjacency(label = "created", direction = Direction.INVERSE)
+  @Incidence(label = "created", direction = Direction.INVERSE)
   public Collection<CreatedBy> getCreatedBy();
 }
 ```
