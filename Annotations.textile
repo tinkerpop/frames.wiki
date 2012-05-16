@@ -15,13 +15,13 @@ Below specifies that annotations that can be used when defining a Frames interfa
 | @@Adjacency@ | @set@ | @label@, @direction@ | set the vertex or vertices @X@ related to the vertex | @@Adjacency(label="X", direction=Direction.OUT)@ |
 | @@Adjacency@ | @add@ | @label@, @direction@ | add a vertex @X@ related to the vertex | @@Adjacency(label="X", direction=Direction.OUT)@ |
 | @@Adjacency@ | @remove@ | @label@, @direction@ | remove a vertex @X@ related to the vertex | @@Adjacency(label="X", direction=Direction.OUT)@ |
-| @@Incident@ | @get@ | @label@, @direction@ | get the edges @X@ related to the vertex | @@Incident(label="X", direction=Direction.OUT)@ |
-| @@Incident@ | @add@ | @label@, @direction@ | add an edge @X@ related to the vertex | @@Incident(label="X", direction=Direction.OUT)@ |
-| @@Incident@ | @remove@ | @label@, @direction@ | remove an edge @X@ related to the vertex | @@Incident(label="X", direction=Direction.OUT)@ |
-| @@Domain@ | @get@ | none | get the domain of the relation (i.e the source) | @@Domain@ |
-| @@Range@ | @get@ | none | get the range of the relation (i.e. the target) | @@Range@ |
+| @@Incidence@ | @get@ | @label@, @direction@ | get the edges @X@ related to the vertex | @@Incidence(label="X", direction=Direction.OUT)@ |
+| @@Incidence@ | @add@ | @label@, @direction@ | add an edge @X@ related to the vertex | @@Incidence(label="X", direction=Direction.OUT)@ |
+| @@Incidence@ | @remove@ | @label@, @direction@ | remove an edge @X@ related to the vertex | @@Incidence(label="X", direction=Direction.OUT)@ |
+| @@Domain@ | @get@ | none | get the domain of the adjacency (i.e the source) | @@Domain@ |
+| @@Range@ | @get@ | none | get the range of the adjacency (i.e. the target) | @@Range@ |
 
-Note that "get" and "set" methods for @@Relations@ can be either single-valued or collection-valued.  For example:
+Note that "get" and "set" methods for @@Adjacency@ can be either single-valued or collection-valued.  For example:
 
 ```java
 public interface Person {
