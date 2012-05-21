@@ -4,12 +4,12 @@ When you develop a Frames-annotation Java interface, you provide it "life" by bi
 
 ```java
 Graph graph = ... // get a reference to the graph
-FramesManager manager = new FramesManager(graph); // create a manager for the graph
+FramedGraph<Graph> framedGraph = new FramedGraph<Graph>(graph); // wrap the base graph
 
-Person marko = manager.frame(graph.getVertex(1), Person.class);
-Person peter = manager.frameVertex(6, Person.class);
-Iterable<Project> javaProjects = manager.frameVertices(graph.getVertices("lang","java"), Project.class);
+Person marko = framedGraph.getVertex(1, Person.class);
+Person peter = framedGraph.getVertex(6, Person.class);
+Iterable<Project> javaProjects = framedGraph.getVertices("lang","java", Project.class);
 
-Knows markoKnowsVadas = manager.frame(graph.getEdge(7), Direction.OUT, Knows.class);
-Knows markoKnowsJosh = manager.frameEdge(8, Direction.OUT, Knows.class);
+Knows markoKnowsVadas = framedGraph.getEdge(7, Direction.OUT, Knows.class);
+Knows markoKnowsJosh = framedGraph.getEdge(8, Direction.OUT, Knows.class);
 ```
