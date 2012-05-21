@@ -1,6 +1,6 @@
 [[https://github.com/tinkerpop/frames/raw/master/doc/images/frames-character-3.png|width=135px]]
 
-It is possible to create new annotations, behaviors for those annotations, and then register them with a @FramesManager@. In order to make use of this feature, two Java classes are required of the developer.
+It is possible to create new annotations, behaviors for those annotations, and then register them with a @FramedGraph@. In order to make use of this feature, two Java classes are required of the developer.
 
 # @Annotation@: An annotation object.
 # @AnnotationHandler@: A class defining the behavior to evaluate when the respective @Annotation@ is used.
@@ -22,10 +22,9 @@ Any implementation of an @AnnotationHandler@ must implement the respective metho
 * Analyze the types of method's provided arguments.
 * Analyze the type of the methods return object.
 
-All the @Annotation@ objects provided by Frames make use of handlers. Please feel free to inspect the source code to get ideas for how to implement your own handlers. Finally, once an @Annotation@ and @AnnotationHandler@ have been created, they can be registered with a @FramesManager@. 
+All the @Annotation@ objects provided by Frames make use of handlers. Please feel free to inspect the source code to get ideas for how to implement your own handlers. Finally, once an @Annotation@ and @AnnotationHandler@ have been created, they can be registered with a @FramedGraph@. 
 
 ```java
-Graph graph = new TinkerGraph("/tmp/tg");
-FramesManager manager = new FramesManager(graph);
-manager.registerAnnotation(new MyAnnotation());
+FramedGraph<TinkerGraph> graph = new FramedGraph<TinkerGraph>(new TinkerGraph("/tmp/tg"));
+graph.registerAnnotation(new MyAnnotation());
 ```
