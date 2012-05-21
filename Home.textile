@@ -31,9 +31,8 @@ public interface Person {
 
 public class Frames {
   public Frames() {
-   Graph graph =  new Neo4jGraph("/tmp/neo4j");
-   FramesManager manager = new FramesManager(graph);
-   Person person = manager.frame(graph.getVertex(1), Person.class);
+   FramedGraph<Neo4jGraph> graph = new FramedGraph<Neo4jGraph>(new Neo4jGraph("/tmp/neo4j"));
+   Person person = graph.getVertex(1, Person.class);
    person.getName(); // equals "marko"
   }
 }
