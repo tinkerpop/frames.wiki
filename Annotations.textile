@@ -21,7 +21,7 @@ Below specifies that annotations that can be used when defining a Frames interfa
 | @@Domain@ | @get@ | none | get the domain of the adjacency (i.e the source) | @@Domain@ |
 | @@Range@ | @get@ | none | get the range of the adjacency (i.e. the target) | @@Range@ |
 
-Note that "get" and "set" methods for @@Adjacency@ can be either single-valued or collection-valued.  For example:
+Note that "get" and "set" methods for @@Adjacency@ can be either single-valued or Iterable-valued.  For example:
 
 ```java
 public interface Person {
@@ -32,14 +32,14 @@ public interface Person {
     void setSpouse(Person spouse);
     
     @Adjacency(label = "child")
-    Collection<Person> getChildren();
+    Iterable<Person> getChildren();
     
     @Adjacency(label = "child")
-    void setChildren(Collection<Person> children);
+    void setChildren(Iterable<Person> children);
 }
 ```
 
-The above interface uses both styles of getter and setter: a collection-valued style which allows you to set multiple values simultaneously, and gives you back all values at once, and a "functional" style which requires you to specify exactly one value (which can be null), and gives you back at most one value.  Each style has its advantages, depending on your application.
+The above interface uses both styles of getter and setter: an Iterable-valued style which allows you to set multiple values simultaneously, and gives you back all values at once, and a "functional" style which requires you to specify exactly one value (which can be null), and gives you back at most one value.  Each style has its advantages, depending on your application.
 
 h2. Using Gremlin in a Frame
 
