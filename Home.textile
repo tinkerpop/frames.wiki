@@ -22,9 +22,9 @@ public interface Person {
   @Property("name")
   public String getName();
   @Incidence(label="knows")
-  public Collection<Knows> getKnows();
+  public Iterable<Knows> getKnows();
   @Adjacency(label="knows")
-  public Collection<Person> getKnowsPeople();
+  public Iterable<Person> getKnowsPeople();
   @Adjacency(label="knows")
   public void addKnowsPerson(final Person person);
 }
