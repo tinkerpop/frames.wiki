@@ -16,12 +16,12 @@ public interface Person {
   public int getAge();
   
   @Adjacency(label="knows")
-  public Collection<Person> getKnowsPeople();
+  public Iterable<Person> getKnowsPeople();
   @Adjacency(label="knows")
   public void addKnowsPerson(Person person);
   
   @Adjacency(label="created")
-  public Collection<Project> getCreatedProjects();
+  public Iterable<Project> getCreatedProjects();
   @Adjacency(label="created")
   public void addCreatedProject(Project project);
 }
@@ -69,10 +69,10 @@ public interface Project extends VertexFrame {
   public int getLanguage();
 
   @Adjacency(label="created", direction=Direction.INVERSE)
-  public Collection<Person> getCreatedByPerson();
+  public Iterable<Person> getCreatedByPerson();
 
   @Incidence(label = "created", direction = Direction.INVERSE)
-  public Collection<CreatedBy> getCreatedBy();
+  public Iterable<CreatedBy> getCreatedBy();
 }
 ```
 
