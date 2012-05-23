@@ -1,3 +1,31 @@
+Frames: An Object to Graph Framework
+"http://frames.tinkerpop.com":http://frames.tinkerpop.com
+
+h2. Frames 2.y.z
+
+!https://github.com/tinkerpop/frames/raw/master/doc/images/frames-2.png!
+
+h3. Version 2.0.0 (May 23, 2012)
+
+```xml
+<dependency>
+  <groupId>com.tinkerpop</groupId>
+  <artifactId>frames</artifactId>
+  <version>2.0.0</version>
+</dependency>
+```
+
+* Removed @Direction@ as now Blueprints @Direction@ enum is used
+* Compressed the number of classes with anonymous inner classes for @Iterators@
+* Renamed @Adjacency@ to @Incidence@ for vertex-edge connections
+* Renamed @Relation@ to @Adjacency@ for vertex-vertex connections
+* @FramesManager@ is replaced by @FramedGraph implements WrapperGraph@
+* @Collection@ no longer supported, only @Iterable@ as this is the true underlying representation
+
+==<hr/>==
+
+h2. Frames 0.x
+
 !https://github.com/tinkerpop/frames/raw/master/doc/images/frames-bracket.png!
 
 h3. Version 0.7 (Bracket -- February 28, 2012)
@@ -9,8 +37,6 @@ h3. Version 0.7 (Bracket -- February 28, 2012)
   <version>0.7</version>
 </dependency>
 ```
-
-Frames 0.7 "JavaDoc":http://tinkerpop.com/maven2/com/tinkerpop/frames/0.7/api/
 
 * Added support for registering annotations
 * Added more @frame@-based methods to @FramesManager@
@@ -31,8 +57,6 @@ h3. Version 0.6 (Truss -- December 7, 2011)
 </dependency>
 ```
 
-Frames 0.6 "JavaDoc":http://tinkerpop.com/maven2/com/tinkerpop/frames/0.6/api/
-
 ==<hr/>==
 
 !https://github.com/tinkerpop/frames/raw/master/doc/images/frames-beams.png!
@@ -46,8 +70,6 @@ h3. Version 0.5 (Beams -- September 18, 2011)
   <version>0.5</version>
 </dependency>
 ```
-
-Frames 0.5 "JavaDoc":http://tinkerpop.com/maven2/com/tinkerpop/frames/0.5/api/
 
 ==<hr/>==
 
@@ -63,8 +85,6 @@ h3. Version 0.4 (Studs -- August 1, 2011)
 </dependency>
 ```
 
-Frames 0.4 "JavaDoc":http://tinkerpop.com/maven2/com/tinkerpop/frames/0.4/api/
-
 * Added 'set to null' / 'remove all' functionality for functional relations.
 * Added @VertexFrame@ and @EdgeFrame@ interfaces to provide access to underlying vertices and edges of frames.
 * Extended @Relation@ support to both multiple-valued and single-valued (functional) relations.
@@ -73,7 +93,7 @@ Frames 0.4 "JavaDoc":http://tinkerpop.com/maven2/com/tinkerpop/frames/0.4/api/
 
 !https://github.com/tinkerpop/frames/raw/master/doc/images/frames-lumber.png!
 
-h3. Version 0.3 (Lumber -- June 15, 2011)
+h3. Version 0.3 (Lumber -- June 11, 2011)
 
 ```xml
 <dependency>
@@ -82,8 +102,6 @@ h3. Version 0.3 (Lumber -- June 15, 2011)
   <version>0.3</version>
 </dependency>
 ```
-
-Frames 0.3 "JavaDoc":http://tinkerpop.com/maven2/com/tinkerpop/frames/0.3/api/
 
 * Added JavaDoc
 
@@ -101,8 +119,6 @@ h3. Version 0.2 (Huff and Puff -- May 8, 2011)
 </dependency>
 ```
 
-Frames 0.2 "JavaDoc":http://tinkerpop.com/maven2/com/tinkerpop/frames/0.2/api/
-
 * Added JavaDoc
 
 ==<hr/>==
@@ -118,7 +134,5 @@ h3. Version 0.1 (Brick By Brick -- April 4, 2011)
   <version>0.1</version>
 </dependency>
 ```
-
-Frames 0.1 "JavaDoc":http://tinkerpop.com/maven2/com/tinkerpop/frames/0.1/api/
 
 * Initial release of the project
