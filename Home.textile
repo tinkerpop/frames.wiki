@@ -40,6 +40,8 @@ public class Frames {
 
 Frames can be used with "Rexster":http://rexster.tinkerpop.com through the "Rexster Kibbles":http://rexster.tinkerpop.com/Rexster-Kibbles Frames extension.
 
+!https://secure.travis-ci.org/tinkerpop/frames.png!:http://travis-ci.org/tinkerpop/frames
+
 ==<hr/>==
 
 * [[Introduction]]
