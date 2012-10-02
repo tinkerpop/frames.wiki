@@ -7,7 +7,7 @@ Please join the Gremlin users group at "http://groups.google.com/group/gremlin-u
 Frames JavaDoc: "2.1.0":http://tinkerpop.com/docs/javadocs/frames/2.1.0/
 Older JavaDocs: "2.0.0":http://tinkerpop.com/docs/javadocs/frames/2.0.0/ - "0.7":http://tinkerpop.com/maven2/com/tinkerpop/frames/0.7/api/ - "0.6":http://tinkerpop.com/maven2/com/tinkerpop/frames/0.6/api/ - "0.5":http://tinkerpop.com/maven2/com/tinkerpop/frames/0.5/api/ - "0.4":http://tinkerpop.com/maven2/com/tinkerpop/frames/0.4/api/ - "0.3":http://tinkerpop.com/maven2/com/tinkerpop/frames/0.3/api/ - "0.2":http://tinkerpop.com/maven2/com/tinkerpop/frames/0.2/api/ - "0.1":http://tinkerpop.com/maven2/com/tinkerpop/frames/0.1/api/
 
-To see older version wikis, please use "http://tinkerpop.com/docs/wikidocs/frames/${version}":http://tinkerpop.com/docs/wikidocs/frames/${version}
+For previous wikidocs, use the following URL schema: "http://tinkerpop.com/docs/wikidocs/frames/${version}/Home.html":http://tinkerpop.com/docs/wikidocs/frames/${version}/Home.html
 
 ```xml
 <dependency>
