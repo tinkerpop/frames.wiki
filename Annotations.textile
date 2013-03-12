@@ -50,7 +50,7 @@ It is possible to make use of a Gremlin path expression as a means of determinin
 
 ```java
 public interface Person {
-    @GremlinGroovy("_().sideEffect{x=it}.out('created').in('created').filter{it!=x}")
+    @GremlinGroovy("_().as('x').out('created').in('created').except('x')")
     public Iterable<Person> getCoCreators();
 }
 ```
