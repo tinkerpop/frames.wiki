@@ -70,7 +70,7 @@ From version 2.3.0 you can also pass parameters to the gremlin expression by usi
 
 ```java
 public interface Person {
-    @GremlinGroovy("_().sideEffect{x=it}.out('created').in('created').filter{it!=x && it['age'] == ageTest}")
+    @GremlinGroovy("_().as('x').out('created').in('created').except('x').has('age',age)")
     public Iterable<Person> getCoCreatorsOfAge(@GremlinParam("ageTest") int age);
 }
 ```
