@@ -60,8 +60,23 @@ In the example above, the vertices at the end of the path expression are framed 
 ```java
 Person marko = framedGraph.frame(graph.getVertex(1), Person.class);
 for (Person coCreator : marko.getCoCreators()) {
-  System.out.println(coCreator.getName())
+  System.out.println(coCreator.getName());
 }
 // josh
 // peter
+```
+
+You can also pass parameters to the gremlin expression by using @@GremlinParam@ to specify the name of the parameter.
+
+```java
+public interface Person {
+    @GremlinGroovy("_().sideEffect{x=it}.out('created').in('created').filter{it!=x && it['age'] == ageTest}")
+    public Iterable<Person> getCoCreatorsOfAge(@GremlinParam("ageTest") int age);
+}
+```
+
+In this example the paramater named 'ageTest' is passed to the script.
+
+```java
+Person josh = marko.getCoCreatorsOfAge(32);
 ```
