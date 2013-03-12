@@ -66,7 +66,7 @@ for (Person coCreator : marko.getCoCreators()) {
 // peter
 ```
 
-You can also pass parameters to the gremlin expression by using @@GremlinParam@ to specify the name of the parameter.
+From version 2.3.0 you can also pass parameters to the gremlin expression by using @@GremlinParam@ to specify the name of the parameter.
 
 ```java
 public interface Person {
