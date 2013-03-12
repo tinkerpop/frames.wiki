@@ -68,10 +68,10 @@ public interface Project extends VertexFrame {
   @Property("lang")
   public int getLanguage();
 
-  @Adjacency(label="created", direction=Direction.INVERSE)
+  @Adjacency(label="created", direction=Direction.IN)
   public Iterable<Person> getCreatedByPerson();
 
-  @Incidence(label = "created", direction = Direction.INVERSE)
+  @Incidence(label = "created", direction = Direction.IN)
   public Iterable<CreatedBy> getCreatedBy();
 }
 ```
