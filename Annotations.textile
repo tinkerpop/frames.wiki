@@ -75,7 +75,7 @@ public interface Person {
 }
 ```
 
-In this example the paramater named 'ageTest' is passed to the script.
+In this example the paramater named 'age' is passed to the script.
 
 ```java
 Person josh = marko.getCoCreatorsOfAge(32);
