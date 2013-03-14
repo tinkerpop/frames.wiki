@@ -2,7 +2,7 @@
 
 In Frames, a schema is defined by a collection of Java interfaces. The rules that bind the Java interfaces to the underlying graph representation are defined by the following:
 
-* Method name prefixes: get, set, add, remove
+* Method name prefixes: get, is, can, set, add, remove
 * Annotations: method metadata.
 
 Below specifies that annotations that can be used when defining a Frames interface. By specifying the method argument and return types, the underlying graph is constrained to the interface specification.
