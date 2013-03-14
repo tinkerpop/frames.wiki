@@ -7,11 +7,11 @@ h2. Frame Adjacencies
 It is possible to make use of a Gremlin path expression as a means of determining vertex adjacency.
 
 |_. annotation |_. method prefix |_. arguments |_. description |_. example |
-| @@GremlinGroovy@ | @get@ | @value@ | get the objects at then end of the expression | @@GremlinGroovy("out('knows')")@ |
+| @@GremlinGroovy@ | @get@ | @value@ | get the objects at then end of the expression | @@GremlinGroovy("it.out('knows')")@ |
 
 ```java
 public interface Person {
-    @GremlinGroovy("_().as('x').out('created').in('created').except('x')")
+    @GremlinGroovy("it.as('x').out('created').in('created').except('x')")
     public Iterable<Person> getCoCreators();
 }
 ```
@@ -31,7 +31,7 @@ From version 2.3.0 you can also pass parameters to the gremlin expression by usi
 
 ```java
 public interface Person {
-    @GremlinGroovy("_().as('x').out('created').in('created').except('x').has('age',age)")
+    @GremlinGroovy("it.as('x').out('created').in('created').except('x').has('age',age)")
     public Iterable<Person> getCoCreatorsOfAge(@GremlinParam("age") int age);
 }
 ```
