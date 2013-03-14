@@ -1,6 +1,6 @@
-[[https://raw.github.com/tinkerpop/frames/master/doc/images/gremlin-in-frames.png]]
+[[https://raw.github.com/tinkerpop/frames/master/doc/images/gremlin-in-frames.png|align=left]]
 
-Gremlin is the graph traversal language of the TinkerPop stack and provides a concise syntax for traversing a Blueprints-enabled graph data structure. Frames leverages Gremlin via annotations in order to allow methods to do more complex computations/traversals than direct incidences and adjacencies as seen with the core Frames annotations.
+"Gremlin":http://gremlin.tinkerpop.com is the graph traversal language of the TinkerPop stack and provides a concise syntax for traversing a Blueprints-enabled graph data structure. Frames leverages Gremlin via annotations in order to allow methods to do more complex computations/traversals than direct incidences and adjacencies as seen with the core Frames annotations.
 
 h2. Frame Adjacencies
 
@@ -46,4 +46,7 @@ h2. Arbitrary Java objects
 
 If the resultant object return type is not a Frame, then it is casted accordingly and returned.
 
-
+```java
+@GremlinGroovy("'1+2'")
+public Integer getASumOfTwoNumbers();
+```
