@@ -1,6 +1,6 @@
 Sometimes you need to be able to initialize a vertex or edge is added to the graph knowing the type of frame that it was created with.
 
-The `FrameInitializer` interface allows a newly added vertex or edge to be initialized before it is returned to the user.
+The @FrameInitializer@ interface allows a newly added vertex or edge to be initialized before it is returned to the user.
 
 ```java
 public interface FrameInitializer {
