@@ -21,12 +21,12 @@ Non-Maven users can get the raw jars from Apache's "Central Repository":http://s
 public interface Person {
   @Property("name")
   public String getName();
-  @Incidence(label="knows")
-  public Iterable<Knows> getKnows();
   @Adjacency(label="knows")
   public Iterable<Person> getKnowsPeople();
   @Adjacency(label="knows")
   public void addKnowsPerson(final Person person);
+  @GremlinGroovy("it.out('knows').out('knows').dedup")
+  public Iterable<Person> getFriendsOfAFriend()
 }
 
 public class Frames {
