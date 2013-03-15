@@ -31,7 +31,7 @@ public interface Person {
 
 public class Frames {
   public Frames() {
-   FramedGraph<Neo4jGraph> graph = new FramedGraph<Neo4jGraph>(new Neo4jGraph("/tmp/neo4j"));
+   FramedGraph<OrientGraph> graph = new FramedGraph<OrientGraph>(new OrientGraph("local:/tmp/orientdb"));
    Person person = graph.getVertex(1, Person.class);
    person.getName(); // equals "marko"
   }
