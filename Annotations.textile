@@ -40,3 +40,14 @@ public interface Person {
 ```
 
 The above interface uses both styles of getter and setter: an Iterable-valued style which allows you to set multiple values simultaneously, and gives you back all values at once, and a "functional" style which requires you to specify exactly one value (which can be null), and gives you back at most one value.  Each style has its advantages, depending on your application.
+
+"add" methods for @@Adjacency@ can be either single-valued or no-valued For example:
+```java
+public interface Person {
+    @Adjacency(label = "friend")
+    Person addFriend(); //Returns a new vertex of type friend
+
+    @Adjacency(label = "friend")
+    Person addFriend(Person friend); //Add an existing person as a friend
+}
+```
