@@ -51,4 +51,5 @@ Frames can be used with "Rexster":http://rexster.tinkerpop.com through the "Rexs
 ** [[User Defined Annotations]] 
 ** [[Frame Initializers]] 
 * Conclusion
+** [[Acknowledgments]] 
 ** [[Release Notes]]
