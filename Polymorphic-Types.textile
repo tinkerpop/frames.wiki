@@ -77,6 +77,6 @@ Frames will just instantiate the compile time supplied interface (i.e. Animal in
 
 Frames will ignore the value, hence will instantiate the compile time supplied interface (i.e. Animal in the previous examples).
 
-*What happens when I create a Frame for an interface that has a @TypeField@ in the hierarchy, but no (registered) @TypeValue@ annotation?
+*What happens when I create a Frame for an interface that has a @TypeField@ in the hierarchy, but no (registered) @TypeValue@ annotation?*
 
 No type information will be stored. Thus if you later frame that element, it will be framed as an instance of the compile time supplied interface.
