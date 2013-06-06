@@ -55,8 +55,7 @@ h2. Using TypedGraphModuleBuilder
 For Frames to actually use the @TypeField@ and @TypeValue@ annotations, a FramedGraph has to know about the interfaces annotated with @TypeValue@. Since there is no efficient way in Java to get all interfaces that have a specific annotation, your code should tell a FramedGraph where to find those interfaces. For the animal hierarchy in the previous example this may be done as follows:
 
 ```java
-static final FramedGraphFactory FACTORY = FramedGraphFactory.createFactory(
-  new TypedGraphModuleBuilder()
+static final FramedGraphFactory FACTORY = new FramedGraphFactory(new TypedGraphModuleBuilder()
     .withClass(Fish.class).withClass(Cat.class).withClass(Dog.class).withClass(Shepherd.class).build()
 );
 ```
