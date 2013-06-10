@@ -4,7 +4,7 @@
 
 h2. Frame Adjacencies
 
-It is possible to make use of a Gremlin path expression as a means of determining vertex adjacency.
+It is possible to make use of a Gremlin path expression as a means of determining vertex adjacency via the @GremlinGroovyModule@.
 
 |_. annotation |_. method prefix |_. arguments |_. description |_. example |
 | @@GremlinGroovy@ | @get@ | @value@ | get and frame the vertices at then end of the expression | @@GremlinGroovy("it.out('knows')")@ |
@@ -20,6 +20,7 @@ public interface Person {
 In the example above, the vertices at the end of the path expression are framed as @Person@ classes.
 
 ```java
+FramedGraph framedGraph = new FramedGraphFactory(new GremlinGroovyModule()).create(graph);
 Person marko = framedGraph.frame(graph.getVertex(1), Person.class);
 for (Person coCreator : marko.getCoCreators()) {
   System.out.println(coCreator.getName());
