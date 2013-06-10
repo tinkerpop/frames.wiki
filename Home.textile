@@ -32,7 +32,7 @@ public interface Person {
 
 public class Frames {
   public Frames() {
-   FramedGraph<OrientGraph> graph = new FramedGraph<OrientGraph>(new OrientGraph("local:/tmp/orientdb"));
+   FramedGraph<OrientGraph> graph = new FramedGraphFactory().create(new OrientGraph("local:/tmp/orientdb"));
    Person person = graph.getVertex(1, Person.class);
    person.getName(); // equals "marko"
   }
