@@ -51,8 +51,9 @@ Frames can be used with "Rexster":http://rexster.tinkerpop.com through the "Rexs
 *** [[Gremlin Annotations]]
 * Advanced Concepts
 ** [[Polymorphic-Types]]
-** [[User Defined Annotations]] 
-** [[Frame Initializers]] 
+** [[Extending Frames via Modules]] 
+*** [[User Defined Annotations]] 
+*** [[Frame Initializers]] 
 * Conclusion
 ** [[Acknowledgments]] 
 ** [[Release Notes]]
