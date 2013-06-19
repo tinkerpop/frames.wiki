@@ -20,19 +20,19 @@ public interface TypeResolver {
 
 To use the type resolver, register it via a module supplied to the @FramedGraphFactory@.
 ```java
-FrameInitializer myInitializer = new FrameInitializer();
+TypeResolver myTypeReolver = new TypeResolver() {
+  public Class<?>[] resolveTypes(Edge e, Class<?> defaultType) {
+    return new Class[] { AdditionalEdge.class }; //Add the AdditionalEdge interface
+  }
+
+  public Class<?>[] resolveTypes(Vertex v, Class<?> defaultType) {
+    return new Class[] { AdditionalVertex.class }; //Add the AdditionalVertex interface
+  }
+};
+
 FramedGraph g = new FramedGraphFactory(FramedGraphFactory factory = new FramedGraphFactory(new AbstractModule() {
   public void doConfigure(FramedGraphConfiguration config) {
-    config.addTypeResolver(new TypeResolver() {
-
-      public Class<?>[] resolveTypes(Edge e, Class<?> defaultType) {
-        return new Class[] { AdditionalEdge.class }; //Add the AdditionalEdge interface
-      }
-
-      public Class<?>[] resolveTypes(Vertex v, Class<?> defaultType) {
-        return new Class[] { AdditionalVertex.class }; //Add the AdditionalVertex interface
-      }
-    });
+    config.addTypeResolver(myTypeResolver);
   }
 });
 
