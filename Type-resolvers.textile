@@ -30,11 +30,11 @@ TypeResolver myTypeResolver = new TypeResolver() {
   }
 };
 
-FramedGraph g = new FramedGraphFactory(FramedGraphFactory factory = new FramedGraphFactory(new AbstractModule() {
+FramedGraph g = new FramedGraphFactory(new AbstractModule() {
   public void doConfigure(FramedGraphConfiguration config) {
     config.addTypeResolver(myTypeResolver);
   }
-});
+}).create(baseGraph);
 
 
 Person p = g.addVertex(Person.class); //p is also an instance of AdditionalVertex
