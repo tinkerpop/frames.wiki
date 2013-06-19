@@ -25,7 +25,7 @@ FramedGraph g = new FramedGraphFactory(new AbstractModule() {
   public void doConfigure(FramedGraphConfiguration config) {
     config.addFrameInitializer(myInitializer);
   }
-}).create(graph);
+}).create(baseGraph);
 
 Person p = g.addVertex(Person.class); //myInitializer is called.
 ```
