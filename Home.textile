@@ -51,7 +51,7 @@ Frames can be used with "Rexster":http://rexster.tinkerpop.com through the "Rexs
 ** [[Creating Frames]]
 ** [[Annotations]] (*Cheat Sheet*)
 ** [[Frames Ecosystem]]
-* [[Modules]]
+* Core Modules
 ** [[Gremlin Groovy]]
 ** [[Typed Graph]]
 * [[Custom Modules]] 
