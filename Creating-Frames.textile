@@ -4,7 +4,7 @@ When you develop a Frames-annotation Java interface, you provide it "life" by bi
 
 ```java
 Graph graph = ... // get a reference to the graph
-FramedGraph<Graph> framedGraph = new FramedGraphFactory.create(graph); // wrap the base graph
+FramedGraph<Graph> framedGraph = new FramedGraphFactory().create(graph); // wrap the base graph
 
 Person marko = framedGraph.getVertex(1, Person.class);
 Person peter = framedGraph.getVertex(6, Person.class);
