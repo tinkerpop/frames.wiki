@@ -20,7 +20,7 @@ public interface TypeResolver {
 
 To use the type resolver, register it via a module supplied to the @FramedGraphFactory@.
 ```java
-TypeResolver myTypeReolver = new TypeResolver() {
+TypeResolver myTypeResolver = new TypeResolver() {
   public Class<?>[] resolveTypes(Edge e, Class<?> defaultType) {
     return new Class[] { AdditionalEdge.class }; //Add the AdditionalEdge interface
   }
