@@ -56,7 +56,8 @@ Frames can be used with "Rexster":http://rexster.tinkerpop.com through the "Rexs
 ** [[Typed Graph]]
 * [[Custom Modules]] 
 *** [[User Defined Annotations]] 
-*** [[Frame Initializers]] 
+*** [[Frame Initializers]]
+*** [[Type Resolvers]] 
 * Conclusion
 ** [[Acknowledgments]] 
 ** [[Release Notes]]
