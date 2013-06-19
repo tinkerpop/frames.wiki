@@ -13,11 +13,19 @@ public interface FrameInitializer {
 }
 ```
 
-To use the initializer simply register it with the `FramedGraph` graph.
+To use the initializer register it via a module with the @FramedGraphFactory@.
 ```java
-FrameInitializer myInitializer = new FrameInitializer();
-FramedGraph g = new FramedGraph(...);
-g.registerFrameInitializer(myInitializer);
+FrameInitializer myInitializer = new FrameInitializer() {
+  public void initElement(final Class<?> kind, final FramedGraph<?> framedGraph, final Element element) {
+    element.setProperty("class", kind.getName()); //For example: save the class name of the frame on the element
+  }
+};
+
+FramedGraph g = new FramedGraphFactory(new AbstractModule() {
+  public void doConfigure(FramedGraphConfiguration config) {
+    config.addFrameInitializer(myInitializer);
+  }
+}).create(graph);
 
 Person p = g.addVertex(Person.class); //myInitializer is called.
 ```
