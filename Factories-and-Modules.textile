@@ -1,4 +1,3 @@
-
 h3. Factories
 
 To obtain a framed graph use a @FramedGraphFactory@.
@@ -14,7 +13,7 @@ h3. Modules
 
 @Modules@ are used to extend the capability of FramedGraph. They are registered in the constructor of the @FramedGraphFactory@.
 
-In this example the framed graph will now support the @GremlinGroovy annotation on frames.
+In this example the framed graph will now support the @@GremlinGroovy@ annotation on frames.
 ```java
 FramedGraphFactory factory = new FramedGraphFactory(new GremlinGroovyModule());
 FramedGraph framedGraph = factory.create(baseGraph);
