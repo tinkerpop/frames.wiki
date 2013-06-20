@@ -56,7 +56,7 @@ Frames can be used with "Rexster":http://rexster.tinkerpop.com through the "Rexs
 ** [[Gremlin Groovy]]
 ** [[Typed Graph]]
 * [[Custom Modules]] 
-*** [[User Defined Annotations]] 
+*** [[Annotation Handlers]] 
 *** [[Frame Initializers]]
 *** [[Type Resolvers]] 
 * Conclusion
