@@ -26,6 +26,9 @@ Any implementation of an @AnnotationHandler@ must implement the respective metho
 All the @Annotation@ objects provided by Frames make use of handlers. Please feel free to inspect the source code to get ideas for how to implement your own handlers. Finally, once an @Annotation@ and @AnnotationHandler@ have been created, they can be registered with a @FramedGraph@.
 
 ```java
-FramedGraph<TinkerGraph> graph = new FramedGraph<TinkerGraph>(new TinkerGraph("/tmp/tg"));
-graph.registerAnnotation(new MyAnnotation());
+FramedGraph g = new FramedGraphFactory(new AbstractModule() {
+  public void doConfigure(FramedGraphConfiguration config) {
+    config.addAnnotationHandler(new MyAnnotation());
+  }
+}).create(baseGraph);
 ```
