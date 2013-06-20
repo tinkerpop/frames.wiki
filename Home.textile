@@ -49,7 +49,7 @@ Frames can be used with "Rexster":http://rexster.tinkerpop.com through the "Rexs
 * [[Introduction]]
 ** [[Getting Started]]
 ** [[Creating Frames]]
-** [[Annotations]] (*Cheat Sheet*)
+** [[Core Annotations]] (*Cheat Sheet*)
 ** [[Factories and Modules]]
 ** [[Frames Ecosystem]]
 * Core Modules
