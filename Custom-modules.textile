@@ -18,3 +18,4 @@ You may wrap the graph being framed by returning the wrapped graph from this @co
 *Notes*
 * The configure method should be fast, as it will potentially be called many times.
 * The configure method should be threadsafe.
+* [[Annotation Handlers]], [[Frame Initializers]] and [[Type Resolvers]] should be threadsafe.
