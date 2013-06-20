@@ -1,4 +1,4 @@
-@TypeResolver@ allow you to add interfaces that a framed element will implement. These are in addition to the interface that was passed in to the framing method, and EdgeFrame or VertexFrame.
+The @TypeResolver@ interface allows you to add interfaces that a framed element will implement. These are in addition to the interface that was passed in to the framing method, and EdgeFrame or VertexFrame.
 
 ```java
 public interface TypeResolver {
