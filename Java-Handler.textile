@@ -23,7 +23,7 @@ interface Person {
 
 }
 ```
-Create a class in the same package that is the same name as the frame interface with a suffix of 'Impl.
+Create a class in the same package that is the same name as the frame interface with a suffix of 'Impl'.
 Note that this class must implement the original interface and may optionally implement JavaHandlerImpl with either Vertex or Edge as a parameter.
 
 ```java
