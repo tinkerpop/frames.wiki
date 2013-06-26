@@ -7,7 +7,7 @@ To use @@JavaHandler@ you must include the module when creating the graph factor
 FramedGraph framedGraph = new FramedGraphFactory(new JavaHandlerModule()).create(graph);
 ```
 
-Here we demonstrate how the @getCoCreators@ using the @@GremlinGroovy@ annotation can be emulated using @@JavaHandler@
+Here we demonstrate how the @getCoCreators@ using the @@GremlinGroovy@ annotation can be emulated using @@JavaHandler@ and also a generic method that uses other methods on the frame.
 
 ```java
 interface Person {
