@@ -12,14 +12,14 @@ Here we demonstrate how the @getCoCreators@ using the @@GremlinGroovy@ annotatio
 ```java
 interface Person {
 
-    @GremlinGroovy("it.as('x').out('created').in('created').except('x')")
-    public Iterable<Person> getCoCreators();
+  @GremlinGroovy("it.as('x').out('created').in('created').except('x')")
+  public Iterable<Person> getCoCreators();
 
-    @JavaHandler
-    public Iterable<Person> getCoCreatorsJava();
+  @JavaHandler
+  public Iterable<Person> getCoCreatorsJava();
 
-    @JavaHandler
-    public String getNameAndAge();
+  @JavaHandler
+  public String getNameAndAge();
 
 }
 ```
