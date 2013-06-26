@@ -29,24 +29,24 @@ Note that this class must implement the original interface and may optionally im
 ```java
 public abstract class PersonImpl implements JavaHandlerImpl<Vertex>, Person {
 
-	public Iterable<Person> getCoCreatorsJava() {
-		return frameVertices(gremlin().as("x").out("created").in("created").except("x"));
-	}
+  public Iterable<Person> getCoCreatorsJava() {
+    return frameVertices(gremlin().as("x").out("created").in("created").except("x"));
+  }
 
-	public String getNameAndAge() {
-		return getName() + " (" + getAge() + ")"; //Call other frame methods that are handled by other annotations.
-	}
+  public String getNameAndAge() {
+    return getName() + " (" + getAge() + ")"; //Call other frame methods that are handled by other annotations.
+  }
 	
 }
 ```
 
 By implementing @JavaHandlerImpl@ your implementation has access to the following:
 ```java
-        FramedGraph<?> g();
-	C it();
-	GremlinPipeline<C, E> gremlin();
-	GremlinPipeline<C, E> gremlin(Object starts);
-	//... Also all the framing methods available on FramedGraph.
+  FramedGraph<?> g();
+  C it();
+  GremlinPipeline<C, E> gremlin();
+  GremlinPipeline<C, E> gremlin(Object starts);
+  //... Also all the framing methods available on FramedGraph.
 ```
 
 h2. Custom handler factory
@@ -54,7 +54,7 @@ h2. Custom handler factory
 If you would rather be in control of the creating the handlers for your methods then you can specify a factory on the module.
 
 ```java
-JavaHandlerFactory handlerFactory = new JavaHandlerFactory() {...};
-FramedGraphFactory factory = new FramedGraphFactory(new JavaHandlerModule().withFactory(handlerFactory))
-FramedGraph framedGraph = factory.create(graph);
+  JavaHandlerFactory handlerFactory = new JavaHandlerFactory() {...};
+  FramedGraphFactory factory = new FramedGraphFactory(new JavaHandlerModule().withFactory(handlerFactory))
+  FramedGraph framedGraph = factory.create(graph);
 ```
