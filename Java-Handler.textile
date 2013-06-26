@@ -1,6 +1,7 @@
 You can use Java to handle your frames methods. This is useful if you have some logic that naturally belongs on your model.
 
 h2. Usage
+
 To use @@JavaHandler@ you must include the module when creating the graph factory:
 ```java
 FramedGraph framedGraph = new FramedGraphFactory(new JavaHandlerModule()).create(graph);
