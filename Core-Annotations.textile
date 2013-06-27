@@ -57,8 +57,8 @@ public interface Person {
 h3. Annotations valid on edges (EdgeFrame):
 
 |_. annotation |_. method prefix |_. arguments |_. description |_. example |
-| @@Initial@ | @get@ | none | get the source (out-vertex) of the edge | @@Domain@ |
-| @@Terminal@ | @get@ | none | get the target (in-vertex) of the edge | @@Range@ |
+| @@Initial@ | @get@ | none | get the source (out-vertex) of the edge | @@Initial@ |
+| @@Terminal@ | @get@ | none | get the target (in-vertex) of the edge | @@Terminal@ |
 | -@@Domain@- | @get@ | none | get the out-vertex of the edge when the frame was created with direction parameter Direction.OUT, otherwise get the in-vertex of the edge | @@Domain@ |
 | -@@Range@- | @get@ | none | get the out-vertex of the edge when the frame was created with direction parameter Direction.IN, otherwise get the in-vertex of the edge | @@Range@ |
 
