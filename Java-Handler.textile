@@ -12,6 +12,12 @@ Here we demonstrate how the @getCoCreators@ using the @@GremlinGroovy@ annotatio
 ```java
 interface Person {
 
+  @Property("name")
+  public String getName();
+
+  @Property("age")
+  public Integer getAge();
+
   @GremlinGroovy("it.as('x').out('created').in('created').except('x')")
   public Iterable<Person> getCoCreators();
 
