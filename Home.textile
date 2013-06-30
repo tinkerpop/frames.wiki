@@ -60,7 +60,7 @@ Frames can be used with "Rexster":http://rexster.tinkerpop.com through the "Rexs
 ** [[Typed Graph]]
 ** [[Java Handler]]
 * [[Custom Modules]] 
-*** [[Annotation Handlers]] 
+*** [[Method Handlers]] 
 *** [[Frame Initializers]]
 *** [[Type Resolvers]] 
 * Conclusion
