@@ -7,7 +7,7 @@ FramedGraphFactory factory = new FramedGraphFactory();
 FramedGraph framedGraph = factory.create(baseGraph);
 ```
 
-A factory should be reused to create many graphs. Under the hood it may share resources between graphs where appropriate.
+A factory should be reused to create many graphs. Under the hood it may share resources between graphs where appropriate. This can make a big difference to performance and memory footprint.
 
 h3. Modules
 
