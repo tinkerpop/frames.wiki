@@ -12,7 +12,7 @@ The @MethodHandler@ interface is provided below.
 ```java
 public interface MethodHandler<T extends Annotation> {
     public Class<T> getAnnotationType();
-    public Object processElement(final Object framedElement, final Method method, final Object[] arguments, final T annotation, final FramedGraph<?> framedGraph, final Element element);
+    public Object processElement(final Object frame, final Method method, final Object[] arguments, final T annotation, final FramedGraph<?> framedGraph, final Element element);
 }
 ```
 
