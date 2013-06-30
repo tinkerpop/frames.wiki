@@ -57,7 +57,7 @@ public interface Person {
 h3. Annotations valid on edges (EdgeFrame):
 
 |_. annotation |_. method prefix |_. arguments |_. description |_. example |
-| @@Link@ | @get@ | none | get vertex using the direction specified | @@Link(Direction.OUT)@ |
+| @@Link@ | @get@ | none | get vertex using the direction specified. This is equivalent to calling Edge.getVertex(direction)  | @@Link(Direction.OUT)@ |
 | -@@Domain@- | @get@ | none | get the out-vertex of the edge when the frame was created with direction parameter @Direction.OUT@, otherwise get the in-vertex of the edge | @@Domain@ |
 | -@@Range@- | @get@ | none | get the out-vertex of the edge when the frame was created with direction parameter @Direction.IN@, otherwise get the in-vertex of the edge | @@Range@ |
 
