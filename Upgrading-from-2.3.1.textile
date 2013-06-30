@@ -49,15 +49,18 @@ Please note that @@Domain@ and @@Range@ do not map directly to either @@Link(Dir
 
 h2. Deprecation of FramedGraph.createEdge(edge, direction)
 
-With the new @Out@ and @In@ annotations we should not require the additional direction state on framed edges. 
+With the new @@Link@ annotation we should not require the additional direction state on framed edges. 
 Therefore if you have migrated all your @@Domain@ and @@Range@ annotations to @@Link(Direction.OUT)@ and @@Link(Direction.IN)@ you can safely use FramedGraph.createEdge(edge) to create your edges without specifying the direction.
 
+h2. Use @MethodHandler@ instead of @AnnotationHandler@
+
+To support the new JavaHandler module and a future validation module @AnnotationHandler@ has been deprecated in favour of @MethodHandler@.
+The new @MethodHandler@ interface is almost identical to @AnnotationHandler@ with the exception of also receiving the frame object and not receiving the Direction parameter.
 
 
 
 
  
-
 
 
 
