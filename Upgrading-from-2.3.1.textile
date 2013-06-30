@@ -24,7 +24,7 @@ You should ideally use the same framed graph factory to create many framed graph
 
 h3. Extending FramedGraph functionality.
 
-Modules are now used to encapsulate the extensions of FramedGraph. This brings together MethodHandlers, TypeResolvers and FrameInitializers in to single units of configuration.
+Modules are now used to encapsulate the extensions of FramedGraph. This brings together MethodHandlers(was AnnotationHandlers), TypeResolvers and FrameInitializers in to single units of configuration.
 
 @FramedGraphFactory@ may be constructed with any number of modules which will all be applied to every @FramedGraph@ created.
 
