@@ -39,7 +39,7 @@ The advantage of this is that each module may internally register any number of 
 
 h3. Use @@Link@ instead of @@Domain@ and @@Range@
 
-Framed edges have got currently got additional internal state over and above the edge they are framing. This is the direction that the frame was created with. This direction is used to flip the meaning of Domain and Range.
+Framed edges have currently got additional internal state over and above the edge they are framing. This is the direction that the frame was created with. This direction is used to flip the meaning of Domain and Range.
 
 In frames 2.4.0 two new annotations have been introduced that follow the Blueprints edge API more closely:
 * Edge.getVertex(Direction.Out) = @Link(Direction.OUT)
