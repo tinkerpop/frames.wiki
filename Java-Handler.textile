@@ -1,4 +1,4 @@
-You can use Java to handle your frames methods. This is useful if you have some logic that naturally belongs on your model.
+You can use Java to handle your frames methods. This is useful you want to embed some logic in your model.
 
 h2. Usage
 
@@ -29,36 +29,47 @@ interface Person {
 
 }
 ```
-Create a nested class in your frame called 'Impl'.
-Note that this class must implement the original interface and may optionally implement JavaHandlerImpl with either Vertex or Edge as a parameter.
+Create a nested abstract class in your frame called 'Impl'.
+Note that this class must implement the original interface and may optionally implement @JavaHandlerContext@ with either Vertex or Edge as a parameter.
 
 ```java
 interface Person {
 
-  //Interface methods go here...
+  //Interface methods excluded for brevity.
 
-  abstract class Impl implements JavaHandlerImpl<Vertex>, Person {
+  abstract class Impl implements JavaHandlerContext<Vertex>, Person {
 
     public Iterable<Person> getCoCreatorsJava() {
       return frameVertices(gremlin().as("x").out("created").in("created").except("x"));
     }
 
     public String getNameAndAge() {
-      return getName() + " (" + getAge() + ")"; //Call other frame methods that are handled by other annotations.
+      return getName() + " (" + getAge() + ")"; //Call other methods that are handled by other annotations.
     }
 	
   }
 }
 ```
 
-By implementing @JavaHandlerImpl@ your implementation has access to the following:
+By implementing @JavaHandlerContext@ your implementation has access to the following:
 ```java
-  FramedGraph<?> g();
-  C it();
-  GremlinPipeline<C, E> gremlin();
-  GremlinPipeline<C, E> gremlin(Object starts);
+  FramedGraph<?> g(); //The graph
+  C it(); //The element being framed
+  GremlinPipeline<C, E> gremlin(); //Start a gremlin pipeline from the framed element
+  GremlinPipeline<C, E> gremlin(Object starts); //Start a gremlin pipeline from an element
   //... Also all the framing methods available on FramedGraph.
 ```
+
+h2. Specifying an alternative implementation class
+
+You can specify an alternative class for your JavaHandler implementation using the @@JavaHandlerClass@ annotation.
+```
+@JavaHandlerClass(MyPersonImpl.class)
+interface Person {
+
+}
+```
+In this case @MyPersonImpl@ will be used in preference to the nested Impl class.
 
 h2. Custom handler factory
 
