@@ -76,15 +76,15 @@ public interface Project extends VertexFrame {
 }
 
 public interface CreatedInfo extends EdgeFrame {
-    @Initial Person getPerson();
-    @Terminal Project getProject();
+    @OutVertex Person getPerson();
+    @InVertex Project getProject();
 
     @Property("weight") public Float getWeight();
     @Property("weight") public void setWeight(float weight);
 }
 ```
 
-There are a few things that are worth exemplifying. First, while the property of the project vertex may have the key @lang@, the method to get and set the property value can be anything. The @@Property@ annotation makes it clear what the explicit property key is. Second, note that there is a difference between a *Adjacency* and an *Incidence*. An adjacency exists between two vertices. An incidence exists between a vertex and edge. An incidence is an @EdgeFrame@ and thus, a wrapper to an edge. The frame class for the edge (@CreatedInfo@) has annotations to mark what the out-vertex (@@Initial@) and in-vertex (@@Terminal@) of the edge frame represent.
+There are a few things that are worth exemplifying. First, while the property of the project vertex may have the key @lang@, the method to get and set the property value can be anything. The @@Property@ annotation makes it clear what the explicit property key is. Second, note that there is a difference between a *Adjacency* and an *Incidence*. An adjacency exists between two vertices. An incidence exists between a vertex and edge. An incidence is an @EdgeFrame@ and thus, a wrapper to an edge. The frame class for the edge (@CreatedInfo@) has annotations to mark what the out-vertex (@@OutVertex@) and in-vertex (@@InVertex@) of the edge frame represent.
 
 Finally, notice that @Project@ extends the special, @VertexFrame@ interface.  While it is not necessary to extend @VertexFrame@ in order to create and manipulate Frames objects, doing so provides access to the @asVertex@ method which takes you from a frame to the underlying Blueprints vertex.  The @EdgeFrame@ interface provides a similar method, @asEdge@.
 
