@@ -37,24 +37,24 @@ FramedGraph framedGraph = factory.create(baseGraph);  //Groovy and typed graph c
 
 The advantage of this is that each module may internally register any number of @MethodHandler@, @TypeResolver@ and @FrameInitializer@ leaving the you to concentrate on the high level feature you are adding to your FramedGraphs.
 
-h3. Use @@Link@ instead of @@Domain@ and @@Range@
+h3. Use @@InVertex@ or @@OutVertex@ instead of @@Domain@ and @@Range@
 
 Framed edges have currently got additional internal state over and above the edge they are framing. This is the direction that the frame was created with. This direction is used to flip the meaning of @@Domain@ and @@Range@.
 
 In frames 2.4.0 two new annotations have been introduced that follow the Blueprints edge API more closely:
-* Edge.getVertex(Direction.Out) = @Link(Direction.OUT)
-* Edge.getVertex(Direction.In) = @Link(Direction.IN)
+* Edge.getVertex(Direction.Out) = @OutVertex
+* Edge.getVertex(Direction.In) = @InVertex
 
 These statements will always be true regardless of the direction that the edge was created with.
 
-Please note that @@Domain@ and @@Range@ do not map directly to either @@Link(Direction.OUT)@ or @@Link(Direction.IN)@
+Please note that @@Domain@ and @@Range@ do not map directly to either @@InVertex@ or @@OutVertex@
 
 @@Domain@ and @@Range@ have been deprecated.
 
 h3. Deprecation of FramedGraph.createEdge(edge, direction)
 
 With the new @@Link@ annotation we should not require the additional direction state on framed edges. 
-Therefore if you have migrated all your @@Domain@ and @@Range@ annotations to @@Link(Direction.OUT)@ and @@Link(Direction.IN)@ you can safely use FramedGraph.createEdge(edge) to create your edges without specifying the direction.
+Therefore if you have migrated all your @@Domain@ and @@Range@ annotations to @@InVertex@ and @@OutVertex@ you can safely use FramedGraph.createEdge(edge) to create your edges without specifying the direction.
 
 h3. Use @MethodHandler@ instead of @AnnotationHandler@
 
@@ -65,7 +65,6 @@ The new @MethodHandler@ interface is almost identical to @AnnotationHandler@ wit
 
 
  
-
 
 
 
