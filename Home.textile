@@ -21,28 +21,32 @@ Frames WikiDoc: "2.3.1":http://www.tinkerpop.com/docs/wikidocs/frames/2.3.0/Home
 
 Non-Maven users can get the raw release jars from Apache's "Central Repository":http://maven.org.  Snapshots can be obtained from "Sonatype":https://oss.sonatype.org/content/repositories/snapshots/  (see "Maven Repositories":https://github.com/tinkerpop/homepage/wiki/Maven-Repositories for more information).
 
+Here is an example Frame interface:
 ```java
 public interface Person {
   @Property("name")
   public String getName();
+
   @Adjacency(label="knows")
   public Iterable<Person> getKnowsPeople();
+
   @Adjacency(label="knows")
   public void addKnowsPerson(final Person person);
-  @GremlinGroovy("it.out('knows').out('knows').dedup")
+
+  @GremlinGroovy("it.out('knows').out('knows').dedup") //Make sure you use the GremlinGroovy module! #1
   public Iterable<Person> getFriendsOfAFriend()
 }
+```
 
-public class Frames {
-  public Frames() {
-   FramedGraph<OrientGraph> graph = new FramedGraphFactory(
-           new GremlinGroovyModule()
-       ).create(new OrientGraph("local:/tmp/orientdb"));
+Now you can use it to interact with the graph:
+```java
+TinkerGraph graph = TinkerGraphFactory.createTinkerGraph(); //This graph is pre-populated.
+FramedGraphFactory factory = new FramedGraphFactory(new GremlinGroovyModule()); //(1)
 
-   Person person = graph.getVertex(1, Person.class);
-   person.getName(); // equals "marko"
-  }
-}
+FramedGraph framedGraph = factory.create(graph); //Frame the graph
+
+Person person = framedGraph.getVertex(1, Person.class);
+person.getName(); // equals "marko"
 ```
 Frames can be used with "Rexster":http://rexster.tinkerpop.com through the "Rexster Kibbles":https://github.com/tinkerpop/rexster/wiki/Rexster-Kibbles Frames extension.
 
