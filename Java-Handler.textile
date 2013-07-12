@@ -45,11 +45,12 @@ interface Person {
 
     public String getNameAndAge() {
       return getName() + " (" + getAge() + ")"; //Call other methods that are handled by other annotations.
-    }
-	
+    }	
   }
 }
 ```
+
+h3. Interacting with the underlying element.
 
 By implementing @JavaHandlerContext@ your implementation has access to the following:
 ```java
@@ -60,9 +61,30 @@ By implementing @JavaHandlerContext@ your implementation has access to the follo
   //... Also all the framing methods available on FramedGraph.
 ```
 
+h3. Frame initialization.
+
+To perform initialization on the frame annotate a no-args method with @@Initializer@. It will be called when a frame is created via the @FramedGraph.addVertex@ or @FramedGraph.addEdge@.
+
+```java
+interface Person {
+
+  //Interface methods excluded for brevity.
+
+  abstract class Impl implements JavaHandlerContext<Vertex>, Person {
+
+    @Initializer
+    public void init() {
+       //This will be called when a new framed element is added to the graph.
+       setAge(23);//Set the default age
+    }
+  }
+}
+```
+
+
 h2. Specifying an alternative implementation class
 
-You can specify an alternative class for your JavaHandler implementation using the @@JavaHandlerClass@ annotation.
+You can specify an alternative class for your @JavaHandler@ implementation using the @@JavaHandlerClass@ annotation.
 ```
 @JavaHandlerClass(MyPersonImpl.class)
 interface Person {
