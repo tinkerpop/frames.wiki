@@ -20,7 +20,9 @@ public interface Person {
 In the example above, the vertices at the end of the path expression are framed as @Person@ classes.
 
 ```java
-FramedGraph framedGraph = new FramedGraphFactory(new GremlinGroovyModule()).create(graph);
+FramedGraphFactory factory = new FramedGraphFactory(new GremlinGroovyModule()); //Use the gremlin groovy module
+FramedGraph framedGraph = factory.create(graph);
+
 Person marko = framedGraph.frame(graph.getVertex(1), Person.class);
 for (Person coCreator : marko.getCoCreators()) {
   System.out.println(coCreator.getName());
@@ -28,6 +30,8 @@ for (Person coCreator : marko.getCoCreators()) {
 // josh
 // peter
 ```
+
+When constructing your ```FramedGraphFactory``` ensure you use the ```GremlinGroovyModule```.
 
 You can also pass parameters to the gremlin expression by using @@GremlinParam@ to specify the name of the parameter.
 
