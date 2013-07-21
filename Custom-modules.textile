@@ -11,11 +11,11 @@ public interface Module {
 }
 ```
 
-@configure@ will be called for every graph that is being framed. At this point you can add [[Annotation Handlers]], [[Frame Initializers]] and [[Type Resolvers]] to the @FramedGraphConfiguration@.
+@configure@ will be called for every graph that is being framed. At this point you can add [[Method Handlers]], [[Frame Initializers]] and [[Type Resolvers]] to the @FramedGraphConfiguration@.
 
 You may wrap the graph being framed by returning the wrapped graph from this @configure@. For example, you could return an EventGraph if your module needs to know about graph events.
 
 *Notes*
 * The configure method should be fast, as it will potentially be called many times.
 * The configure method should be threadsafe.
-* [[Annotation Handlers]], [[Frame Initializers]] and [[Type Resolvers]] should be threadsafe.
+* [[Method Handlers]], [[Frame Initializers]] and [[Type Resolvers]] should be threadsafe.
