@@ -7,8 +7,6 @@ Please join the Gremlin users group at "http://groups.google.com/group/gremlin-u
 Frames JavaDoc: "2.3.1":http://tinkerpop.com/docs/javadocs/frames/2.3.0/ -  "2.3.0":http://tinkerpop.com/docs/javadocs/frames/2.3.0/ - "2.2.0":http://tinkerpop.com/docs/javadocs/frames/2.2.0/ - "2.1.0":http://tinkerpop.com/docs/javadocs/frames/2.1.0/ - "2.0.0":http://tinkerpop.com/docs/javadocs/frames/2.0.0/ - "0.7":http://tinkerpop.com/maven2/com/tinkerpop/frames/0.7/api/ - "0.6":http://tinkerpop.com/maven2/com/tinkerpop/frames/0.6/api/ - "0.5":http://tinkerpop.com/maven2/com/tinkerpop/frames/0.5/api/ - "0.4":http://tinkerpop.com/maven2/com/tinkerpop/frames/0.4/api/ - "0.3":http://tinkerpop.com/maven2/com/tinkerpop/frames/0.3/api/ - "0.2":http://tinkerpop.com/maven2/com/tinkerpop/frames/0.2/api/ - "0.1":http://tinkerpop.com/maven2/com/tinkerpop/frames/0.1/api/
 Frames WikiDoc: "2.3.1":http://www.tinkerpop.com/docs/wikidocs/frames/2.3.0/Home.html - "2.3.0":http://www.tinkerpop.com/docs/wikidocs/frames/2.3.0/Home.html - "2.2.0":http://www.tinkerpop.com/docs/wikidocs/frames/2.2.0/Home.html - "2.1.0":http://www.tinkerpop.com/docs/wikidocs/frames/2.1.0/Home.html - "2.0.0":http://www.tinkerpop.com/docs/wikidocs/frames/2.0.0/Home.html
 
-*WARNING*: Please use Frames 2.3.1 as 2.3.0 has a severe bug that has since been ameliorated in 2.3.1. Note that the WikiDocs and JavaDocs are identical for the two versions.
-
 ```xml
 <dependency>
   <groupId>com.tinkerpop</groupId>
