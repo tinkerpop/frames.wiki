@@ -31,7 +31,7 @@ for (Person coCreator : marko.getCoCreators()) {
 // peter
 ```
 
-When constructing your @FramedGraphFactory@ ensure you use the @GremlinGroovyModule@.
+When constructing your @FramedGraphFactory@ ensure you include the @GremlinGroovyModule@.
 
 You can also pass parameters to the gremlin expression by using @@GremlinParam@ to specify the name of the parameter.
 
