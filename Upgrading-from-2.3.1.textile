@@ -16,7 +16,7 @@ FramedGraph framedGraph = factory.create(baseGraph);
 ```
 
 This has a couple of benefits:
-* Resources can be shared between graphs
+* Resources can be shared between graphs.
 * Complex configuration of the @FramedGraph@ can be pushed out to separate @Module@ classes with their own APIs.
 
 You should ideally use the same framed graph factory to create many framed graphs.
