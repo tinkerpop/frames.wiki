@@ -53,7 +53,7 @@ Please note that @@Domain@ and @@Range@ do not map directly to either @@InVertex
 
 h3. Deprecation of FramedGraph.createEdge(edge, direction)
 
-With the new @@Link@ annotation we should not require the additional direction state on framed edges. 
+@@InVertex@ and @@OutVertex@ do not require the additional direction state on framed edges. 
 Therefore if you have migrated all your @@Domain@ and @@Range@ annotations to @@InVertex@ and @@OutVertex@ you can safely use FramedGraph.createEdge(edge) to create your edges without specifying the direction.
 
 h3. Use @MethodHandler@ instead of @AnnotationHandler@
