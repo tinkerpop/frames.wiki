@@ -5,6 +5,6 @@ h2. Getting Indexes
 Frames has no notion of indexes. To obtain an index, use Blueprints.
 
 ```java
-Graph graph = framedGraph.getBaseGraph(); // get reference to graph
+IndexedGraph graph = framedGraph.getBaseGraph(); // get reference to graph
 Index index = graph.getIndex("myIndex", Vertex.class);
 ```
