@@ -76,11 +76,16 @@ public interface Project extends VertexFrame {
 }
 
 public interface CreatedInfo extends EdgeFrame {
-    @OutVertex Person getPerson();
-    @InVertex Project getProject();
+    @Property("weight")
+    public Float getWeight();
+    @Property("weight")
+    public void setWeight(float weight);
 
-    @Property("weight") public Float getWeight();
-    @Property("weight") public void setWeight(float weight);
+    @OutVertex
+    Person getPerson();
+
+    @InVertex
+    Project getProject();
 }
 ```
 
