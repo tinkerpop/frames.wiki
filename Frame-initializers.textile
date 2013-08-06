@@ -27,7 +27,7 @@ FramedGraph g = new FramedGraphFactory(new AbstractModule() {
   }
 }).create(baseGraph);
 
-Person p = g.addVertex(Person.class); //myInitializer is called.
+Person p = g.addVertex(null, Person.class); //myInitializer is called.
 ```
 Every registered initializer is called before returning the new element.
 
