@@ -10,7 +10,7 @@ FramedGraph framedGraph = new FramedGraphFactory(new JavaHandlerModule()).create
 Here we demonstrate how the @getCoCreators@ using the @@GremlinGroovy@ annotation can be emulated using @@JavaHandler@ and also a generic method that uses other methods on the frame.
 
 ```java
-interface Person {
+public interface Person {
 
   @Property("name")
   public String getName();
