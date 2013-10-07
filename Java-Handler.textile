@@ -33,11 +33,11 @@ Create a nested abstract class in your frame called 'Impl'.
 Note that this class must implement the original interface and may optionally implement @JavaHandlerContext@ with either Vertex or Edge as a parameter.
 
 ```java
-interface Person {
+public interface Person {
 
   //Interface methods excluded for brevity.
 
-  abstract class Impl implements JavaHandlerContext<Vertex>, Person {
+  public abstract class Impl implements JavaHandlerContext<Vertex>, Person {
 
     public Iterable<Person> getCoCreatorsJava() {
       return frameVertices(gremlin().as("x").out("created").in("created").except("x"));
@@ -66,11 +66,11 @@ h3. Frame initialization.
 To perform initialization on the frame annotate a no-args method with @@Initializer@. It will be called when a frame is created via the @FramedGraph.addVertex@ or @FramedGraph.addEdge@.
 
 ```java
-interface Person {
+public interface Person {
 
   //Interface methods excluded for brevity.
 
-  abstract class Impl implements JavaHandlerContext<Vertex>, Person {
+  public abstract class Impl implements JavaHandlerContext<Vertex>, Person {
 
     @Initializer
     public void init() {
