@@ -87,7 +87,7 @@ h2. Specifying an alternative implementation class
 You can specify an alternative class for your @JavaHandler@ implementation using the @@JavaHandlerClass@ annotation.
 ```
 @JavaHandlerClass(MyPersonImpl.class)
-interface Person {
+public interface Person {
 
 }
 ```
