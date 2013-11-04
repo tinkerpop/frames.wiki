@@ -37,9 +37,9 @@ public interface Person {
 Now you can use it to interact with the graph:
 ```java
 TinkerGraph graph = TinkerGraphFactory.createTinkerGraph(); //This graph is pre-populated.
-FramedGraphFactory factory = new FramedGraphFactory(new GremlinGroovyModule()); //(1)
+FramedGraphFactory factory = new FramedGraphFactory(new GremlinGroovyModule()); //(1) Factories should be reused for performance and memory conservation.
 
-FramedGraph framedGraph = factory.create(graph); //Frame the graph
+FramedGraph framedGraph = factory.create(graph); //Frame the graph.
 
 Person person = framedGraph.getVertex(1, Person.class);
 person.getName(); // equals "marko"
